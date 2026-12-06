@@ -1,7 +1,6 @@
 # Smart PPE Detection System
 ### AI-based workplace safety monitoring using computer vision and deep learning
-## Author
-##  – Aleem - / AI Student
+## Author – Aleem - / AI Student
 
 ## GitHub: https://github.com/aleem-771
 
@@ -111,9 +110,6 @@ Per-class mAP50-95:
 ## Future improvements
 Associate PPE with each worker (geometric rules) to flag violations, webcam/video mode, worker tracking,
 violation reports, detection history database, admin dashboard.
-
-## Author
-**Arslan Haider** – Computer Science / Cybersecurity student
 
 ## Acknowledgements
 Atharion PPE Detection Dataset, PyTorch, Ultralytics, OpenCV, Streamlit.
