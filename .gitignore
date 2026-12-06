@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+dataset/original/
+dataset/classification/
+dataset/data.yaml
+runs/
+*.pt
+!models/.gitkeep
+!models/yolo11n_ppe.pt

@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+     hardhat       0.92      0.98      0.95       309
+      person       0.98      0.88      0.93       349
+ safety_vest       0.91      0.96      0.93       220
+
+    accuracy                           0.94       878
+   macro avg       0.93      0.94      0.94       878
+weighted avg       0.94      0.94      0.94       878
